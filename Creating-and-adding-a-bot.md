@@ -24,11 +24,4 @@ Now select your server in the dropdown, then click "Authorize".
 Note that your bot will connect to your server but it wont have specific permissions. If you want to create an automatic role, go to "Bot" tab in your bot settings page and scroll down. Select your desired permissions and copy the result number to the final part of the URL you used before (the one you copied and pasted your Client ID inside)
 ![Authorized](https://i.imgur.com/EtsI5qG.png)
 
-That's it! Now you can start your bot and enjoy chatting!
-
-**IMPORTANT: you should NEVER give your bot's token to anybody you do not trust, and never EVER under any circumstances push it to a public Git repo where everyone can see it.** The token gives you full access to your bot account's permissions, so if somebody gains access to it maliciously they could do any number of bad things with the bot -- this includes leaving all of its guilds (servers), spamming unfavorable links or messages in text channels, deleting messages/channels in guilds where it has moderator permissions, and other nasty stuff along those lines. Keep it a secret!  
-However, if your token ever does get compromised or you suspect it has been, the very first thing you should do is [go to its Discord Apps page](https://discordapp.com/developers/applications/me), then "Bot" tab on the left sidebar and then click "Regenerate" and "Yes, do it!" in the confirmation dialog. This will give you a unique, brand-new token that you can update your bot's code with.  
-!["Generate a new token?" link. The token is fake, don't worry.](https://i.imgur.com/StIfkbg.png)  
-![Confirmation dialog for generating new token](https://i.imgur.com/GI3i4Jm.png)
-Afterwards, take the appropriate measures to place this new token in a secure place where it can't be leaked or compromised again. If you would like to open-source your bot's code without disclosing its token, you can store the token in a separate file (which your bot can load the token from), then add this file to .gitignore to ensure that it isn't published along with the rest of your bot.  
-Good luck!
+That's it!
