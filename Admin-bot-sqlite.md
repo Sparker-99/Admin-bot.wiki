@@ -20,4 +20,4 @@ ___
 
 Latest binary build is available at:
 
-* [Google Drive](https://drive.google.com/file/d/1dYkmA9d5-GXa68qAyFcMJYHgpWznRFJm/view?usp=sharing)
+* [Github (Sqlite)](https://github.com/Sparker-99/Admin-bot/releases)
